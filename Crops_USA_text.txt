@@ -1,0 +1,20 @@
+# The task is to predict the volume of the wheat harvest in the USA for the current year. We believe it depends on two factors: the planted area and the yield.
+- Yield is the amount of harvest that can be collected from one acre of land. It is affected by many parameters: the quality of the soil, fertilizers, and irrigation, 
+pests, the number of farmers, natural disasters, and most significantly—weather.
+- Planted area is the number of acres sown.
+
+If you multiply the yield by the planted area, you get the total harvest volume. It is now very important for us to understand what influences the result more 
+strongly—the yield or the planted area.
+
+## What kind of decision will be made based on this information?
+
+# Strategic. We are a young startup—we can accurately predict only one factor, and we plan to take the second factor from the data of the previous year.
+All that remains is to determine which will help us get a more accurate harvest forecast.
+
+## In what form do you want to receive the result?
+
+# We would like to see some kind of graphs that show what influences the harvest more. This will make it easier to discuss with the team.
+
+	Final Task
+Determine which will provide a more accurate forecast of the harvest volume: predicting the planted area or predicting the yield.
+
